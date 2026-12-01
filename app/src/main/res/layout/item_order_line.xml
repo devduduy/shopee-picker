@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardItem"
+    style="@style/Widget.Hero.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:orientation="horizontal">
+
+            <!-- Product Category Icon Box (bg_rack_icon style) -->
+            <FrameLayout
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_rack_icon">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_box_product" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvProductName"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:textColor="@color/hero_text"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        tools:text="TELUR CURAH 15 BUTIR" />
+
+                    <TextView
+                        android:id="@+id/tvItemPickStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_chip_green"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="3dp"
+                        android:textColor="@color/hero_green"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:visibility="gone"
+                        tools:text="TERPENUHI"
+                        tools:visibility="visible" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvSkuVariant"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/hero_text_muted"
+                    android:textSize="13sp"
+                    tools:text="SKU: 2670539 • Model: Default" />
+
+                <TextView
+                    android:id="@+id/tvBarcode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/hero_text_muted"
+                    android:textSize="12sp"
+                    tools:text="Barcode: 8991002670539" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvShopeePrice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/hero_navy"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        tools:text="Shopee: Rp27.000" />
+
+                    <TextView
+                        android:id="@+id/tvStorePrice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:textColor="@color/hero_text_muted"
+                        android:textSize="13sp"
+                        tools:text="Store: Rp25.000" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvOrderedQty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/hero_text"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    tools:text="Ordered Qty: 3" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Interactive Stepper Container (DRAFT mode only) -->
+        <LinearLayout
+            android:id="@+id/layoutStepperContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_stat_box"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="10dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Shipped Qty:"
+                android:textColor="@color/hero_navy"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/btnQtyMinus"
+                android:layout_width="44dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_stepper_btn"
+                android:contentDescription="Kurangi Shipped Qty"
+                android:src="@drawable/ic_remove" />
+
+            <EditText
+                android:id="@+id/etShippedQty"
+                android:layout_width="68dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/bg_quantity"
+                android:gravity="center"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="4"
+                android:selectAllOnFocus="true"
+                android:textColor="@color/hero_navy"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:text="3" />
+
+            <ImageButton
+                android:id="@+id/btnQtyPlus"
+                android:layout_width="44dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_stepper_btn"
+                android:contentDescription="Tambah Shipped Qty"
+                android:src="@drawable/ic_add" />
+        </LinearLayout>
+
+        <!-- Inline Qty Validation Error -->
+        <TextView
+            android:id="@+id/tvQtyError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/hero_red"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:text="Shipped Qty tidak boleh melebihi Ordered Qty." />
+
+        <!-- Read-Only Shipped Qty Row (SUSPEND_PICKING & COMPLETED) -->
+        <LinearLayout
+            android:id="@+id/layoutReadOnlyShipped"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_stat_box"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="8dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Shipped Qty:"
+                android:textColor="@color/hero_text_muted"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvReadOnlyShippedQty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/hero_green"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="3 / 3" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

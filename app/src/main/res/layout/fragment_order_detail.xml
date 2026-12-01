@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hero_surface"
+    android:orientation="vertical">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/nestedScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Order Header Summary Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardOrderSummary"
+                    style="@style/Widget.Hero.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="SHOPEE ORDER NO"
+                                    android:textColor="@color/hero_text_muted"
+                                    android:textSize="10sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvOrderNumber"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:textColor="@color/hero_navy"
+                                    android:textSize="20sp"
+                                    android:textStyle="bold"
+                                    tools:text="260716T0S40GEQ" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvHhtStatusBadge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_chip_amber"
+                                android:paddingHorizontal="12dp"
+                                android:paddingVertical="5dp"
+                                android:textColor="@color/hero_amber"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                tools:text="DRAFT" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/tvShopeeStatusBadge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_chip_blue"
+                                android:paddingHorizontal="10dp"
+                                android:paddingVertical="3dp"
+                                android:textColor="@color/hero_blue"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                tools:text="Shopee: Processed" />
+
+                            <TextView
+                                android:id="@+id/tvPaymentBadge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:background="@drawable/bg_chip_neutral"
+                                android:paddingHorizontal="10dp"
+                                android:paddingVertical="3dp"
+                                android:textColor="@color/hero_neutral"
+                                android:textSize="11sp"
+                                android:textStyle="bold"
+                                tools:text="UNPAID" />
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginVertical="12dp"
+                            android:background="@color/hero_card_border" />
+
+                        <TextView
+                            android:id="@+id/tvCourierAndBuyer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/hero_text"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            tools:text="SPX Instant Prioritas • Pembeli: Dewi Lestari" />
+
+                        <TextView
+                            android:id="@+id/tvOrderedAt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/hero_text_muted"
+                            android:textSize="13sp"
+                            tools:text="Waktu Order: 10 Agu 2026, 18:40" />
+
+                        <TextView
+                            android:id="@+id/tvAssignedTerminal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/hero_blue"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            tools:text="Machine: 0112HHT01 • Cashier: 168 - IVAN" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:orientation="horizontal">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="6dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/bg_stat_box"
+                                android:orientation="vertical"
+                                android:padding="10dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="TOTAL ITEM / QTY"
+                                    android:textColor="@color/hero_text_muted"
+                                    android:textSize="10sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvSummaryItemQty"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:textColor="@color/hero_navy"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold"
+                                    tools:text="2 Item • Picked 2/3" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/bg_stat_box"
+                                android:orientation="vertical"
+                                android:padding="10dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="TOTAL ORDER"
+                                    android:textColor="@color/hero_text_muted"
+                                    android:textSize="10sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvSummaryTotalAmount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:textColor="@color/hero_navy"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold"
+                                    tools:text="Rp73.000" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Quick Product Barcode/SKU Verification Bar (DRAFT only) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardScanProduct"
+                    style="@style/Widget.Hero.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone"
+                    app:cardCornerRadius="14dp"
+                    app:strokeColor="@color/hero_navy"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="VERIFIKASI SCAN PRODUK (KEYBOARD WEDGE READY)"
+                            android:textColor="@color/hero_navy"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/tilScanProduct"
+                                style="@style/Widget.Hero.TextInputLayout"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:endIconMode="clear_text"
+                                app:hintEnabled="false"
+                                app:startIconDrawable="@drawable/ic_search">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/etScanProduct"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:hint="@string/hint_scan_product"
+                                    android:imeOptions="actionDone"
+                                    android:inputType="textNoSuggestions"
+                                    android:maxLines="1"
+                                    android:minHeight="48dp"
+                                    android:textSize="14sp" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnScanPlusOne"
+                                style="@style/Widget.Hero.PrimaryButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="48dp"
+                                android:layout_marginStart="8dp"
+                                android:minHeight="48dp"
+                                android:paddingHorizontal="14dp"
+                                android:text="+1"
+                                app:cornerRadius="12dp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvScanFeedback"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:visibility="gone"
+                            tools:text="SKU 3052850 terverifikasi (+1)"
+                            tools:visibility="visible" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Completed Read-Only Summary Card (COMPLETED only) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardCompletionSummary"
+                    style="@style/Widget.Hero.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/hero_green_soft"
+                    app:cardCornerRadius="14dp"
+                    app:strokeColor="@color/hero_green"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="RINGKASAN PENYELESAIAN (PAID TRANSACTION)"
+                            android:textColor="@color/hero_green"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvCompletionInvoiceCard"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textColor="@color/hero_navy"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            tools:text="Invoice No (Kode Ambil): 6LDN  •  Card No: 2608095COMP001" />
+
+                        <TextView
+                            android:id="@+id/tvCompletionTerminalTime"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/hero_text"
+                            android:textSize="13sp"
+                            tools:text="Terminal: 0112HHT01 • Kasir: 168 - IVAN • Selesai: 10 Agu 2026, 16:42" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Return & Refund Audit Card (COMPLETED when records exist) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardReturnRefundSummary"
+                    style="@style/Widget.Hero.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/hero_amber_soft"
+                    app:cardCornerRadius="14dp"
+                    app:strokeColor="@color/hero_amber">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="14dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="CATATAN RETUR &amp; REFUND MARKETPLACE"
+                            android:textColor="@color/hero_amber"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvReturnRefundDetails"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/hero_text"
+                            android:textSize="13sp"
+                            tools:text="Retur RTN-2608094-01 • Refund Rp19.500 (SHOPEEPAY)" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Items Section Header -->
+                <TextView
+                    android:id="@+id/tvItemsSectionTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:textColor="@color/hero_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Daftar Produk (2 Item)" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvOrderItems"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    tools:itemCount="2"
+                    tools:listitem="@layout/item_order_line" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- Sticky Bottom Action Panel -->
+    <LinearLayout
+        android:id="@+id/layoutBottomPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_panel"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="16dp">
+
+        <!-- PENDING Actions -->
+        <LinearLayout
+            android:id="@+id/layoutActionsPending"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPendingDelete"
+                style="@style/Widget.Hero.OutlinedRedButton"
+                android:layout_width="0dp"
+                android:layout_height="54dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="0.4"
+                android:text="@string/action_delete" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCreateOrder"
+                style="@style/Widget.Hero.PrimaryButton"
+                android:layout_width="0dp"
+                android:layout_height="54dp"
+                android:layout_weight="0.6"
+                android:text="@string/action_create_order" />
+        </LinearLayout>
+
+        <!-- DRAFT Actions -->
+        <LinearLayout
+            android:id="@+id/layoutActionsDraft"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveAsDraft"
+                    style="@style/Widget.Hero.OutlinedAmberButton"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_save_draft" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveReady"
+                    style="@style/Widget.Hero.PrimaryButton"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_save_ready" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDraftDelete"
+                style="@style/Widget.Hero.OutlinedRedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:minHeight="48dp"
+                android:text="@string/action_delete" />
+        </LinearLayout>
+
+        <!-- SUSPEND PICKING Actions -->
+        <LinearLayout
+            android:id="@+id/layoutActionsSuspend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRevertToDraft"
+                    style="@style/Widget.Hero.OutlinedAmberButton"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_revert_draft" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSuspendDelete"
+                    style="@style/Widget.Hero.OutlinedRedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_delete" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCompleteOrder"
+                style="@style/Widget.Hero.GreenButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/action_complete_order" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

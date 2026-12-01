@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hero Shop Picker</string>
+    <string name="login_headline">Hero Shop Picker</string>
+    <string name="login_subtitle">Omnichannel Fulfillment System • Authorized personnel only.</string>
+    <string name="label_store_code">Store Code (4 Digit)</string>
+    <string name="hint_store_code">Contoh: 0112</string>
+    <string name="label_username">Username</string>
+    <string name="hint_username">Contoh: admin.0112</string>
+    <string name="label_password">Password</string>
+    <string name="action_login">LOGIN</string>
+    <string name="version_format">Versi %s</string>
+
+    <!-- Navigation & Shell -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_shop_picker">Shop Picker</string>
+    <string name="nav_settings">Pengaturan HHT</string>
+    <string name="nav_profile">Profil &amp; Sesi</string>
+    <string name="nav_logout">Logout</string>
+    <string name="drawer_header_title">HERO - Shop Picker</string>
+    <string name="drawer_header_subtitle">Marketplace Fulfillment HHT</string>
+    <string name="cd_open_drawer">Buka menu navigasi</string>
+    <string name="cd_navigate_back">Kembali</string>
+    <string name="cd_hero_logo">Logo Hero Supermarket</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_priority_section">Pesanan Perlu Diproses</string>
+    <string name="dashboard_open_picker">Buka Shop Picker</string>
+    <string name="dashboard_pos_not_configured_title">Terminal HHT Belum Diatur</string>
+    <string name="dashboard_pos_not_configured_desc">Atur Machine Number (xxxxHHTyy) dan Cashier sebelum melakukan Create Order.</string>
+    <string name="dashboard_setup_pos_cta">Atur HHT</string>
+    <string name="dashboard_change_pos">Ubah</string>
+    <string name="kpi_pending">Pending</string>
+    <string name="kpi_draft">Draft</string>
+    <string name="kpi_suspend">Suspend Picking</string>
+    <string name="kpi_completed">Completed</string>
+
+    <!-- Device Settings -->
+    <string name="settings_title">Pengaturan HHT</string>
+    <string name="settings_eyebrow">KONFIGURASI TERMINAL POS</string>
+    <string name="settings_headline">Machine &amp; Cashier</string>
+    <string name="settings_subtitle">Pastikan Machine Number dan Cashier berbeda dari terminal kasir reguler agar transaksi Shopee tidak tercampur.</string>
+    <string name="label_machine_number">Machine Number (xxxxHHTyy)</string>
+    <string name="hint_machine_number">Contoh: 0112HHT01</string>
+    <string name="helper_machine_number">Tidak boleh sama dengan POS kasir reguler / Express / RTE / Bakery. Gunakan nomor urut HHT berbeda per perangkat.</string>
+    <string name="label_cashier_id">Cashier ID</string>
+    <string name="hint_cashier_id">Contoh: 168</string>
+    <string name="label_cashier_password">Cashier Password</string>
+    <string name="action_save_config">Simpan Konfigurasi</string>
+    <string name="action_fill_example">Isi Contoh Cepat (0112HHT01 / 168)</string>
+    <string name="action_reset_config">Reset Konfigurasi Shift</string>
+
+    <!-- Shop Picker List -->
+    <string name="picker_title">Shop Picker</string>
+    <string name="picker_eyebrow">OPERASIONAL MARKETPLACE</string>
+    <string name="picker_subtitle">Antrean Pesanan Shopee</string>
+    <string name="tab_pending">Pending (%d)</string>
+    <string name="tab_completed">Completed (%d)</string>
+    <string name="hint_search_order">Scan / Cari Shopee Order No</string>
+    <string name="action_reset">Reset</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_draft">Draft</string>
+    <string name="filter_suspend">Suspend Picking</string>
+    <string name="empty_orders_title">Tidak ada pesanan</string>
+    <string name="empty_orders_desc">Belum ada pesanan yang sesuai filter atau pencarian saat ini.</string>
+    <string name="quick_scan_dialog_title">Quick Scan Resi Shopee</string>
+    <string name="quick_scan_dialog_hint">Scan atau ketik Shopee Order No</string>
+
+    <!-- Order Detail -->
+    <string name="detail_title">Detail Order</string>
+    <string name="hint_scan_product">Scan Barcode / SKU Produk untuk +1 Qty</string>
+    <string name="action_create_order">Create Order</string>
+    <string name="action_save_draft">Save as Draft</string>
+    <string name="action_save_ready">Save (Ready)</string>
+    <string name="action_revert_draft">Revert to Draft</string>
+    <string name="action_complete_order">Complete Order</string>
+    <string name="action_delete">Hapus</string>
+
+    <!-- Complete Dialog & Success -->
+    <string name="complete_dialog_title">Verifikasi Serah Terima Driver</string>
+    <string name="complete_dialog_subtitle">Masukkan Kode Pengambilan dan verifikasi Shopee Order No dari resi/driver.</string>
+    <string name="label_invoice_no">Invoice No (Kode Pengambilan)</string>
+    <string name="hint_invoice_no">Contoh: 6LDN</string>
+    <string name="label_card_no">Card No (Shopee Order No)</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_confirm_complete">Konfirmasi Complete</string>
+    <string name="success_headline">Order Selesai</string>
+    <string name="success_subtitle">Order telah dipindahkan ke daftar Completed dan tercatat sebagai PAID Transaction.</string>
+    <string name="success_back_cta">Kembali ke Shop Picker</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil &amp; Sesi</string>
+    <string name="profile_logout_note">Pastikan seluruh order berstatus Draft atau Suspend Picking sudah disinkronkan sebelum berganti shift.</string>
+</resources>

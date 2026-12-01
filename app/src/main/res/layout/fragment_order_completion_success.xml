@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hero_surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="132dp"
+            android:layout_height="132dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_circle_green_soft"
+            android:gravity="center"
+            android:text="OK"
+            android:textColor="@color/hero_green"
+            android:textSize="42sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="@string/success_headline"
+            android:textColor="@color/hero_navy"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/success_subtitle"
+            android:textColor="@color/hero_text_muted"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ringkasan Serah Terima"
+                android:textColor="@color/hero_navy"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="@color/hero_card_border" />
+
+            <TextView
+                android:id="@+id/tvSuccessOrderNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/hero_text"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Shopee Order No: 260716T0VQD09V" />
+
+            <TextView
+                android:id="@+id/tvSuccessInvoiceNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/hero_text"
+                android:textSize="14sp"
+                tools:text="Invoice No (Kode Pengambilan): 6LDN" />
+
+            <TextView
+                android:id="@+id/tvSuccessCardNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/hero_text"
+                android:textSize="14sp"
+                tools:text="Card No: 260716T0VQD09V" />
+
+            <TextView
+                android:id="@+id/tvSuccessTerminal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/hero_text_muted"
+                android:textSize="13sp"
+                tools:text="Machine: 0112HHT01 • Cashier: 168 - IVAN" />
+
+            <TextView
+                android:id="@+id/tvSuccessTotals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/hero_navy"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Total: 2 Item • Rp44.500 (PAID)" />
+
+            <TextView
+                android:id="@+id/tvSuccessTimestamp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/hero_text_muted"
+                android:textSize="13sp"
+                tools:text="Waktu Selesai: 10 Agu 2026, 19:45" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackToPicker"
+            style="@style/Widget.Hero.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/success_back_cta"
+            app:cornerRadius="16dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
